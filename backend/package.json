@@ -1,0 +1,23 @@
+{
+  "name": "all-in-one-mart-backend",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Backend API for All-In-One Mart",
+  "main": "src/server.js",
+  "scripts": {
+    "dev": "node --watch src/server.js",
+    "start": "node src/server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.9.2",
+    "express-validator": "^7.2.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.10.1"
+  }
+}
